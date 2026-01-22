@@ -1,0 +1,7 @@
+{
+  "name": "Aloña Mendi Schedule Extractor",
+  "description": "Extract structured weekly sports schedules from Aloña Mendi club images using Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
